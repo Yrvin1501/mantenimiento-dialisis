@@ -795,15 +795,6 @@
       "notas": "(Aqua C H 6)"
     },
     {
-      "id": 139,
-      "_order": 138,
-      "hospital": "MIGUEL SERVET INFANT",
-      "tipo": "Desinfección química",
-      "fecha": "2028-07-27",
-      "fechaStr": "2028-07-27",
-      "notas": "Infantil alquilada 4680"
-    },
-    {
       "id": 140,
       "_order": 139,
       "hospital": "CLINICO",
