@@ -795,15 +795,6 @@
       "notas": "(Aqua C H 6)"
     },
     {
-      "id": 132,
-      "_order": 131,
-      "hospital": "MIGUEL SERVET INFANT",
-      "tipo": "CTS",
-      "fecha": "2027-06-30",
-      "fechaStr": "2027-06-30",
-      "notas": "Infantil alquilada 1079"
-    },
-    {
       "id": 133,
       "_order": 132,
       "hospital": "MIGUEL SERVET INFANT",
