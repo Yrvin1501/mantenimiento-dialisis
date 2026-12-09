@@ -795,24 +795,6 @@
       "notas": "(Aqua C H 6)"
     },
     {
-      "id": 133,
-      "_order": 132,
-      "hospital": "MIGUEL SERVET INFANT",
-      "tipo": "Filtros",
-      "fecha": "2026-12-01",
-      "fechaStr": "2026-12-01",
-      "notas": "Infantil alquilada 1079"
-    },
-    {
-      "id": 134,
-      "_order": 133,
-      "hospital": "MIGUEL SERVET INFANT",
-      "tipo": "Carbón",
-      "fecha": "2026-12-01",
-      "fechaStr": "2026-12-01",
-      "notas": "Infantil alquilada 1079"
-    },
-    {
       "id": 135,
       "_order": 134,
       "hospital": "MIGUEL SERVET INFANT",
